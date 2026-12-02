@@ -1,8 +1,12 @@
 # LG AX · 주방 가전 상품기획 에이전트
 
-고객 후기에 나온 불편을 기존 제품의 설명서와 대조하고, 개선안을 근거와 함께 검토하는 상품기획 도구입니다. 국립창원대학교 LG AX 해커톤에 **키친에서치킨먹기** 팀으로 참가했습니다(미수상).
+주방 가전의 고객 후기를 읽을 때는 제품에 이미 있는 기능과 아직 남은 불편을 구분해야 합니다. 키친에서치킨먹기 팀은 후기와 제품 문서를 대조하고, 근거를 열어 보며 개선안을 작성하는 기획 작업실을 만들었습니다. 국립창원대 LG AX 해커톤 참가작입니다(미수상).
 
-<img src="evals/web/20261005/p2-web-003-live-results/live-results-concepts.png" width="680" alt="팀이 웹 검증에서 기록한 콘셉트 결과 화면">
+기획자는 다룰 제품과 질문을 고른 뒤, 근거 대조 화면에서 후기·제품 정보를 확인합니다. 제안이 만들어지면 특정 항목만 다시 요청하고 변경 이력을 비교할 수 있습니다.
+
+<a href="docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="로컬 웹 빌드의 테스트 자료 모드 · 근거 대조 화면에서 기획 요청 입력까지"></a>
+
+[시연 영상 재생 · MP4](docs/demo/walkthrough.mp4) · 로컬 웹 빌드의 테스트 자료 모드 · 근거 대조 화면에서 기획 요청 입력까지
 
 ## 기획안 한 부분만 다시 쓰고 싶을 때
 
@@ -15,5 +19,16 @@
 | [팀 설계 문서](기획/채택안_Agent설계.md) | 고객 불편과 기존 제품을 비교하는 흐름 |
 
 [개발·검증 하네스](https://github.com/unknownamed/lg-ax-harness) · [제품 배포 안내](https://github.com/unknownamed/lg-ax-agent)
+
+## 로컬 작업실 열기
+
+Node.js 24에서 웹 프로젝트의 빌드를 확인했습니다. 처음에는 **근거 대조 → 계약 fixture**를 선택하면 예시 자료로 화면을 살펴볼 수 있습니다. 영상은 이 모드에서 질문을 입력하는 과정입니다. 실제 모델 답변을 생성하려면 작업실 서버와 실행기 설정이 추가로 필요합니다.
+
+```sh
+cd apps/web
+npm ci
+npm run build
+npm run dev
+```
 
 [팀 원본 저장소](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026) · [기존 팀 README](https://github.com/unknownamed/lg-ax-2026/blob/eab85d48385f965eef48c07a6cdd8f6fd9851c62/README.md)
