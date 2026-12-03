@@ -4,7 +4,7 @@
 
 기획자는 다룰 제품과 질문을 고른 뒤, 근거 대조 화면에서 후기·제품 정보를 확인합니다. 제안이 만들어지면 특정 항목만 다시 요청하고 변경 이력을 비교할 수 있습니다.
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@691ee91baa8b1f558453acc180010dede3409f23/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="로컬 웹 빌드의 테스트 자료 모드 · 근거 대조 화면에서 기획 요청 입력까지"></a>
+<img src="docs/demo/walkthrough.gif" width="700" alt="로컬 웹 빌드의 테스트 자료 모드 · 근거 대조 화면에서 기획 요청 입력까지">
 
 [시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@691ee91baa8b1f558453acc180010dede3409f23/docs/demo/walkthrough.mp4) · 로컬 웹 빌드의 테스트 자료 모드 · 근거 대조 화면에서 기획 요청 입력까지
 
