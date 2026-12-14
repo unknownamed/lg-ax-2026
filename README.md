@@ -32,7 +32,7 @@
 - **단계 검사와 보류**: 단계 선언의 모순을 다음 생성 전에 걸러내고, 보류한 값과 누락된 불편 후기 ID를 수정 요청에 함께 돌려줍니다. [#173](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/173) · [#177](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/177) · [#182](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/182)
 - **근거 보존**: 후기별 맥락과 제품 근거를 유지하고, 기존 제품 근거와 새 가설의 검증을 구분하는 지침을 보완했습니다. [#192](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/192) · [#199](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/199)
 - **항목별 수정**: 검토에 걸린 항목만 다시 생성하고, 수정 횟수를 제한하며, 원문 근거·비교·요약과 다른 항목은 보존합니다. [#251](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/251)
-- **통합 점검과 출력**: 공식 안내 인쇄·FAQ 출력과 통합 소비 검수를 정리했습니다. [#248](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/248) · [#265](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/265)
+- **통합 점검과 출력**: 공식 안내 인쇄·FAQ 출력과 통합 점검 흐름을 정리했습니다. [#248](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/248) · [#265](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/265)
 
 ## 실행 방법
 
