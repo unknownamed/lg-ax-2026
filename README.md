@@ -1,52 +1,69 @@
 # LG AX · 주방 가전 상품기획 에이전트
 
-주방 가전의 고객 후기를 읽을 때는 제품에 이미 있는 기능과 아직 남은 불편을 구분해야 합니다. 키친에서치킨먹기 팀은 후기와 제품 문서를 대조하고, 근거를 열어 보며 개선안을 작성하는 기획 작업실을 만들었습니다. 국립창원대 LG AX 해커톤 참가작입니다(미수상).
+주방 가전의 고객 후기를 읽을 때는 제품에 이미 있는 기능과 아직 남은 불편을 구분해야 합니다. 이 프로젝트는 후기와 제품 문서를 나란히 놓고 근거를 열어 보며 개선안을 작성하는 상품기획 작업실입니다. 국립창원대 LG AX 해커톤 참가작이며, 팀 키친에서치킨먹기가 만들었습니다.
 
-기획자는 다룰 제품과 질문을 고른 뒤, 근거 대조 화면에서 후기·제품 정보를 확인합니다. 제안이 만들어지면 특정 항목만 다시 요청하고 변경 이력을 비교할 수 있습니다.
+<img src="docs/demo/walkthrough.gif" width="700" alt="웹 작업실의 근거 대조 화면. 후기와 제품 설명서를 나란히 확인하고 기획 요청을 입력합니다">
 
-<img src="docs/demo/walkthrough.gif" width="700" alt="로컬 웹 빌드의 테스트 자료 모드 · 근거 대조 화면에서 기획 요청 입력까지">
+[시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@691ee91baa8b1f558453acc180010dede3409f23/docs/demo/walkthrough.mp4) · 시연은 예시 자료(계약 fixture) 모드입니다.
 
-[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@691ee91baa8b1f558453acc180010dede3409f23/docs/demo/walkthrough.mp4) · 로컬 웹 빌드의 테스트 자료 모드 · 근거 대조 화면에서 기획 요청 입력까지
+`Python` · `React` · `TypeScript` · `Vite` · `MCP`
 
-## 기획자는 어떤 결과를 받나요?
-
-| 기획자가 묻는 질문 | 작업실에서 보는 자료 |
+| 항목 | 내용 |
 | --- | --- |
-| 고객은 무엇을 불편해하나요? | 제품과 질문을 정하고 관련 후기에서 불편이 드러난 대목을 읽습니다. |
-| 이미 제공하는 기능인가요? | 고객의 표현과 제품 자료를 나란히 놓고 기존 기능이 어디까지 대응하는지 비교합니다. |
-| 무엇을 바꾸고 어떻게 설명하나요? | 제안과 근거를 함께 읽고, 보완할 항목을 골라 재생성하거나 결과를 보고서로 내보냅니다. |
+| 기간 | 2026년 9월 ~ 10월 |
+| 형태 | 해커톤 팀 프로젝트 4명 |
+| 맡은 부분 | 상품기획 판단 코어 (근거 검사, 수정 한도, 항목별 수정) |
 
-위 영상은 테스트 자료를 넣은 웹 작업실에서 근거를 살피고 기획 요청을 입력하는 장면입니다. 완성된 결과를 확인하려면 냉장고 합성 사례로 저장·내보내기를 실제 실행한 [결과 뷰어](https://github.com/unknownamed/lg-ax-harness)를 볼 수 있습니다. [웹 작업실](apps/web) · [API](apps/api)
+## 주요 기능
 
-## 기획안 한 부분만 다시 쓰고 싶을 때
-
-황대겸은 재생성 과정에서 수정 횟수를 제한하고, 원문 근거와 비교·요약 및 다른 항목을 보존하는 처리를 구현했습니다. [구현과 검토 PR #251](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/251)
-
-| 어디서 확인하나요? | 무엇을 볼 수 있나요? |
+| 기획자가 묻는 질문 | 작업실이 보여 주는 것 |
 | --- | --- |
-| [웹 작업실](apps/web) | 기획자가 콘셉트와 근거를 확인하는 화면 |
-| [API](apps/api) · [MCP](apps/mcp) | 웹과 에이전트에서 같은 기획 과정을 사용하는 진입점 |
-| [팀 설계 문서](기획/채택안_Agent설계.md) | 고객 불편과 기존 제품을 비교하는 흐름 |
+| 고객은 무엇을 불편해하나요? | 제품과 질문을 정하고, 관련 후기에서 불편이 드러난 대목을 읽습니다. |
+| 이미 제공하는 기능인가요? | 고객의 표현과 제품 설명서를 나란히 놓고 기존 기능이 어디까지 대응하는지 비교합니다. |
+| 무엇을 바꾸고 어떻게 설명하나요? | 제안과 근거를 함께 읽고, 보완할 항목만 골라 다시 생성하며, 수정 이력을 비교합니다. |
 
-[개발·검증 하네스](https://github.com/unknownamed/lg-ax-harness) · [제품 배포 안내](https://github.com/unknownamed/lg-ax-agent)
+같은 판단 코어를 웹 작업실([apps/web](apps/web))과 API·MCP([apps/api](apps/api), [apps/mcp](apps/mcp))가 함께 씁니다. 실제 모델 답변을 받으려면 작업실 서버와 모델 실행기 설정이 따로 필요합니다.
 
-## 검토자가 기획안 한 항목만 반려한 경우
+## 내가 한 일
 
-기획자가 냉장고 사용 후기를 읽고 개선안을 두 가지 작성했다고 가정해 보겠습니다. 검토자는 한 제안에서만 기존 제품 기능과의 비교가 부족하다고 판단할 수 있습니다. 이때 처음부터 새 기획안을 만들면 이미 확인한 제안과 그 제안이 인용한 원문까지 다시 검토해야 합니다.
+판단 코어(`packages/core`)를 맡아 병합된 PR 19개를 올렸습니다.
 
-이 프로젝트에서 수정의 단위는 **검토에 걸린 항목**입니다. 어느 항목을 다시 생성할지 정하고, 수정한 뒤에는 원문 근거·기존 기능과의 비교·요약이 결과에 남았는지 봅니다. 수정 횟수에도 상한을 둡니다. 한 항목의 재생성이 반복되면서 나머지 기획 작업까지 계속 지연되는 것을 막기 위해서입니다. [항목별 수정과 보존 범위를 다룬 PR](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/251/files)
+- **판단 계약**: 입력·근거·판단이 서로 맞는지 검사하는 계약과 최대 2회 수정 정책을 만들었습니다. 설명서에 언급이 없다는 이유로 미지원으로 확정하거나 다른 모델의 근거를 쓰면 통과하지 못합니다. [#51](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/51)
+- **단계 검사와 보류**: 단계 선언의 모순을 다음 생성 전에 걸러내고, 보류한 값과 누락된 불편 후기 ID를 수정 요청에 함께 돌려줍니다. [#173](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/173) · [#177](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/177) · [#182](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/182)
+- **근거 보존**: 후기별 맥락과 제품 근거를 유지하고, 기존 제품 근거와 새 가설의 검증을 구분하는 지침을 보완했습니다. [#192](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/192) · [#199](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/199)
+- **항목별 수정**: 검토에 걸린 항목만 다시 생성하고, 수정 횟수를 제한하며, 원문 근거·비교·요약과 다른 항목은 보존합니다. [#251](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/251)
+- **통합 점검과 출력**: 공식 안내 인쇄·FAQ 출력과 통합 소비 검수를 정리했습니다. [#248](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/248) · [#265](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/265)
 
-읽을 때는 결과 문장 한 줄을 골라 **고객이 어떤 불편을 말했는지 → 제품 설명에는 이미 어떤 기능이 있는지 → 제안이 그 차이를 어떻게 줄이는지** 순서로 따라가면 됩니다. 웹 시연은 예시 입력으로 근거 화면과 요청 작성을 보여주고, 변경 보존 동작은 위 PR의 코드와 검증 기록에서 확인할 수 있습니다.
+## 실행 방법
 
-## 로컬 작업실 열기
-
-Node.js 24에서 웹 프로젝트의 빌드를 확인했습니다. 처음에는 **근거 대조 → 계약 fixture**를 선택하면 예시 자료로 화면을 살펴볼 수 있습니다. 영상은 이 모드에서 질문을 입력하는 과정입니다. 실제 모델 답변을 생성하려면 작업실 서버와 실행기 설정이 추가로 필요합니다.
+웹 작업실은 `apps/web`에서 실행합니다. Node.js 24에서 의존성 설치와 빌드, 개발 서버 응답을 확인했습니다. 화면 위쪽에서 "계약 fixture"를 선택하면 예시 자료로 둘러볼 수 있습니다.
 
 ```sh
 cd apps/web
 npm ci
 npm run build
-npm run dev
+npm run dev      # http://127.0.0.1:5173
 ```
 
-[팀 원본 저장소](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026) · [기존 팀 README](https://github.com/unknownamed/lg-ax-2026/blob/eab85d48385f965eef48c07a6cdd8f6fd9851c62/README.md)
+API 서버와 작업실 서버는 Python 3.11과 `uv`를 사용합니다. 실행 순서는 [apps/web/README.md](apps/web/README.md)에 있으며, 이 서버들은 직접 실행해 확인하지 않았습니다.
+
+## 구조
+
+```text
+apps/
+├─ web/        React + Vite 기획 작업실
+├─ api/        작업실 API
+└─ mcp/        MCP 서버
+packages/
+├─ core/       판단 코어 (근거 검사, 수정 한도)
+└─ contracts/  JSON Schema 공통 계약
+skills/        단계별 Skill (need_extract, product_compare, review_revision 등)
+data/ evals/   자료와 평가
+docs/          설계·운영 문서
+```
+
+## 참고
+
+- 팀 원본 저장소: [2026-LG-kitchen-chicken-team/lg-ax-2026](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026)
+- 개발·검증 하네스: [unknownamed/lg-ax-harness](https://github.com/unknownamed/lg-ax-harness) · 제품 설치 안내: [unknownamed/lg-ax-agent](https://github.com/unknownamed/lg-ax-agent)
+- 기존 팀 README: [보기](https://github.com/unknownamed/lg-ax-2026/blob/eab85d48385f965eef48c07a6cdd8f6fd9851c62/README.md)
