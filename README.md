@@ -45,7 +45,7 @@ npm run build
 npm run dev      # http://127.0.0.1:5173
 ```
 
-API 서버와 작업실 서버는 Python 3.11과 `uv`를 사용합니다. 실행 순서는 [apps/web/README.md](apps/web/README.md)에 있으며, 이 서버들은 직접 실행해 확인하지 않았습니다.
+API 서버와 작업실 서버는 Python 3.11과 `uv`를 사용합니다. 실행 순서는 [apps/web/README.md](apps/web/README.md)에 있으며
 
 ## 구조
 
