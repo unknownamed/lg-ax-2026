@@ -4,7 +4,7 @@
 
 <img src="docs/demo/walkthrough.gif" width="700" alt="기획 요청을 입력하고 후기와 제품 설명서를 대조한 뒤 콘셉트 후보, 수정 이력, 리뷰 동향을 확인하는 화면">
 
-[시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@691ee91baa8b1f558453acc180010dede3409f23/docs/demo/walkthrough.mp4) · 예시 자료로 실행한 화면입니다.
+[시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@264a08148bed3497d31805db2578b32842efe22b/docs/demo/walkthrough.mp4) · 예시 자료로 실행한 화면입니다.
 
 `Python` · `React` · `TypeScript` · `Vite` · `MCP`
 
