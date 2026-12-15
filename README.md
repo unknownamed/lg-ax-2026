@@ -2,9 +2,9 @@
 
 주방 가전의 고객 후기를 읽을 때는 제품에 이미 있는 기능과 아직 남은 불편을 구분해야 합니다. 이 프로젝트는 후기와 제품 문서를 나란히 놓고 근거를 열어 보며 개선안을 작성하는 상품기획 작업실입니다. 국립창원대 LG AX 해커톤 참가작이며, 팀 키친에서치킨먹기가 만들었습니다.
 
-<img src="docs/demo/walkthrough.gif" width="700" alt="웹 작업실의 근거 대조 화면. 후기와 제품 설명서를 나란히 확인하고 기획 요청을 입력합니다">
+<img src="docs/demo/walkthrough.gif" width="700" alt="기획 요청을 입력하고 후기와 제품 설명서를 대조한 뒤 콘셉트 후보, 수정 이력, 리뷰 동향을 확인하는 화면">
 
-[시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@691ee91baa8b1f558453acc180010dede3409f23/docs/demo/walkthrough.mp4) · 시연은 예시 자료(계약 fixture) 모드입니다.
+[시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-2026@691ee91baa8b1f558453acc180010dede3409f23/docs/demo/walkthrough.mp4) · 예시 자료로 실행한 화면입니다.
 
 `Python` · `React` · `TypeScript` · `Vite` · `MCP`
 
